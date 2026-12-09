@@ -6,17 +6,27 @@ Darkest Dungeon 1 공략 오버레이 (Tauri v2 + React + TypeScript + Vite).
 
 ## 설치
 
-현재는 소스에서 빌드해 설치합니다. 처음 한 번만 준비하면 이후에는 만들어진 실행 파일만 쓰면 됩니다.
-
 ### 요구 사항
 
-- **Windows 10/11** (HUD와 게임 창 추적은 Windows 전용)
+- **Windows 10/11** 64비트 (HUD와 게임 창 추적은 Windows 전용)
 - **Darkest Dungeon 1** (Steam 버전). 게임 화면 모드는 **창 모드 또는 테두리 없는 창 모드**여야 합니다. 전체화면(독점) 모드에서는 오버레이와 HUD가 게임에 가려집니다.
-- 빌드 도구
-  - [Node.js](https://nodejs.org/) 20 이상
-  - [Rust](https://rustup.rs/) stable (MSVC 툴체인)
-  - [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) ("C++를 사용한 데스크톱 개발" 워크로드)
-  - WebView2 런타임 (Windows 10/11에는 보통 이미 설치되어 있음)
+- WebView2 런타임 (Windows 10/11에는 보통 이미 설치되어 있음)
+
+### 방법 1: 실행 파일 내려받기 (추천)
+
+1. [Releases](https://github.com/jjong0/dd-overlay/releases/latest)에서 최신 버전의 `dd-overlay-…-windows-x64.exe`를 내려받습니다.
+2. 원하는 폴더에 두고 실행합니다. 설치 과정은 없습니다(바탕화면 바로가기를 만들어 두면 편합니다).
+3. 처음 실행할 때 Windows SmartScreen이 "PC 보호" 경고를 띄울 수 있습니다. 코드 서명을 하지 않은 개인 프로젝트라서 그렇습니다. **추가 정보 → 실행**을 누르세요. 릴리스 노트에 있는 SHA-256 값으로 파일이 원본인지 확인할 수 있습니다.
+
+그다음 아래 [처음 실행할 때](#처음-실행할-때)를 따라 설정하면 됩니다.
+
+### 방법 2: 소스에서 빌드
+
+코드를 직접 고치거나 최신 `main` 브랜치를 쓰고 싶을 때의 방법입니다. 빌드 도구가 추가로 필요합니다.
+
+- [Node.js](https://nodejs.org/) 20 이상
+- [Rust](https://rustup.rs/) stable (MSVC 툴체인)
+- [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) ("C++를 사용한 데스크톱 개발" 워크로드)
 
 PowerShell에서 winget으로 한 번에 설치할 수 있습니다.
 
@@ -26,9 +36,7 @@ winget install Rustlang.Rustup
 winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
 ```
 
-설치 후에는 새 터미널을 열어야 `node`, `cargo` 명령이 인식됩니다.
-
-### 빌드
+설치 후에는 새 터미널을 열어야 `node`, `cargo` 명령이 인식됩니다. 그다음 빌드합니다.
 
 ```powershell
 git clone https://github.com/jjong0/dd-overlay.git
