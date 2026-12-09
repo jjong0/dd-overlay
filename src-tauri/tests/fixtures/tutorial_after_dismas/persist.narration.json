@@ -1,0 +1,31 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 1,
+    "raid_entry_log": {
+      "0": {
+        "entry_type": "enter_hallway",
+        "audio_event_type": "/vo/tutorial/first_dungeon",
+        "count": 1
+      },
+      "1": {
+        "entry_type": "combat_start",
+        "audio_event_type": "/vo/tutorial/second_battle",
+        "count": 1
+      }
+    },
+    "town_visit_entry_log": {},
+    "campaign_entry_log": {
+      "0": {
+        "entry_type": "enter_hallway",
+        "audio_event_type": "/vo/tutorial/first_dungeon",
+        "count": 1
+      },
+      "1": {
+        "entry_type": "combat_start",
+        "audio_event_type": "/vo/tutorial/second_battle",
+        "count": 1
+      }
+    }
+  }
+}

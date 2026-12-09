@@ -1,0 +1,9 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 1,
+    "read_page_indexes": [],
+    "raid_read_page_indexes": [],
+    "raid_unread_page_indexes": []
+  }
+}

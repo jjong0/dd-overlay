@@ -1,0 +1,1475 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 40993,
+    "raid_instance": {
+      "id": "generated_0",
+      "map_name": "",
+      "torch_setting": "",
+      "raid_rules_override": "",
+      "is_plot_quest": false,
+      "type": "explore",
+      "dungeon": "crypts",
+      "difficulty": 1,
+      "length": 2,
+      "counted_in_generation": true,
+      "goal_ids": [
+        "explore_all_rooms"
+      ],
+      "progression_goal_ids": 0,
+      "use_default_progression_goals": true,
+      "completion_reward": {
+        "resolve_xp": 3,
+        "resolve_xp_per_wave_kill": 0,
+        "items_definition": {
+          "items": {
+            "0": {
+              "id": "",
+              "type": "gold",
+              "amount": 4500,
+              "added_buffs": 0,
+              "hero_name": "",
+              "previous_trinket_id": "",
+              "did_transform": false,
+              "trinkets_gained_count": 0
+            },
+            "1": {
+              "id": "deed",
+              "type": "heirloom",
+              "amount": 5,
+              "added_buffs": 0,
+              "hero_name": "",
+              "previous_trinket_id": "",
+              "did_transform": false,
+              "trinkets_gained_count": 0
+            },
+            "2": {
+              "id": "antiq_2",
+              "type": "trinket",
+              "amount": 1,
+              "added_buffs": 0,
+              "hero_name": "",
+              "previous_trinket_id": "",
+              "did_transform": false,
+              "trinkets_gained_count": 0
+            }
+          }
+        },
+        "additional_threshold_trinket_rewards": {},
+        "max_times_dungeon_xp_awarded": 0
+      },
+      "threshold_rewards": {},
+      "completion_threshold": 0,
+      "is_from_town_event": false,
+      "explore_all_rooms": {
+        "explored_room_count": 1,
+        "target_room_count": 12
+      },
+      "town_progression_goals": {
+        "town_progression_explore": {
+          "explored_room_count": 1,
+          "target_room_count": 3
+        },
+        "town_progression_battle": {
+          "current_battle_count": 0,
+          "target_battle_count": 2
+        },
+        "town_progression_trait": {
+          "current_trait_count": 3,
+          "target_trait_count": 1
+        },
+        "town_progression_deaths_door": {
+          "current_deaths_door_count": 7,
+          "target_deaths_door_count": 1
+        }
+      }
+    },
+    "in_area": 1128427363,
+    "start_elapsed_time": 1158534121,
+    "teleported": false,
+    "torchlight": 0.0,
+    "ambush_start_torchlight": 0.0,
+    "shard_consume_percent": 0.0,
+    "areatile": 2,
+    "last_room_id": 1131376498,
+    "in_doorway": {
+      "area_to": 1701736302,
+      "tile_to": 0,
+      "implied": true
+    },
+    "party": {
+      "IsMovingLeft()": false,
+      "retreat_room": 1128427363,
+      "heroes": [
+        14
+      ],
+      "start_heroes_size": 4,
+      "inventory": {
+        "items": {
+          "0": {
+            "id": "firewood",
+            "type": "supply",
+            "amount": 1,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "1": {
+            "id": "holy_water",
+            "type": "supply",
+            "amount": 1,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "2": {
+            "id": "",
+            "type": "provision",
+            "amount": 12,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "3": {
+            "id": "",
+            "type": "provision",
+            "amount": 2,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "4": {
+            "id": "torch",
+            "type": "supply",
+            "amount": 8,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "5": {
+            "id": "torch",
+            "type": "supply",
+            "amount": 3,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "6": {
+            "id": "shovel",
+            "type": "supply",
+            "amount": 2,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "7": {
+            "id": "medicinal_herbs",
+            "type": "supply",
+            "amount": 1,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          },
+          "8": {
+            "id": "skeleton_key",
+            "type": "supply",
+            "amount": 2,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          }
+        }
+      },
+      "hunger_room_buffer": 2
+    },
+    "stat_database": {
+      "UNDEFINED": {
+        "count": 0,
+        "entries": {}
+      },
+      "ROOM_VISITED": {
+        "count": 1,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1158534121,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 8,
+                "data_type": 6,
+                "data": 1131376498
+              }
+            }
+          }
+        }
+      },
+      "BATTLE_COMPLETED": {
+        "count": 0,
+        "entries": {}
+      },
+      "HALLWAY_STEP_COMPLETED": {
+        "count": 2,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1159014940,
+            "count": 0,
+            "parameters": {}
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1159022313,
+            "count": 0,
+            "parameters": {}
+          }
+        }
+      },
+      "MONSTER_DEFEATED": {
+        "count": 3,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1159436386,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1159728205,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "2": {
+            "value": 1.0,
+            "time_stamp": 1160808526,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          }
+        }
+      },
+      "MONSTER_ENCOUNTERED": {
+        "count": 6,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1159067396,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": -638909294
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": 600127982
+              }
+            }
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1159322007,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "2": {
+            "value": 1.0,
+            "time_stamp": 1159322007,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "3": {
+            "value": 1.0,
+            "time_stamp": 1159582101,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "4": {
+            "value": 1.0,
+            "time_stamp": 1159783102,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          },
+          "5": {
+            "value": 1.0,
+            "time_stamp": 1160846188,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 1736194781
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": -2111703327
+              }
+            }
+          }
+        }
+      },
+      "AMBUSHED": {
+        "count": 0,
+        "entries": {}
+      },
+      "CURIO_INVESTIGATED": {
+        "count": 1,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1159060570,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 128,
+                "data_type": 5,
+                "data": 1044552280
+              }
+            }
+          }
+        }
+      },
+      "TRAIT_APPLIED": {
+        "count": 4,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1160639992,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 256,
+                "data_type": 5,
+                "data": 1879153409
+              }
+            }
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1160738759,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 256,
+                "data_type": 5,
+                "data": 1879153409
+              }
+            }
+          },
+          "2": {
+            "value": 1.0,
+            "time_stamp": 1160873759,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 256,
+                "data_type": 5,
+                "data": 1586001645
+              }
+            }
+          },
+          "3": {
+            "value": 1.0,
+            "time_stamp": 1160974109,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 256,
+                "data_type": 5,
+                "data": 1879153409
+              }
+            }
+          }
+        }
+      },
+      "DEATHS_DOOR_APPLIED": {
+        "count": 7,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1160611203,
+            "count": 0,
+            "parameters": {}
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1160661465,
+            "count": 0,
+            "parameters": {}
+          },
+          "2": {
+            "value": 1.0,
+            "time_stamp": 1160718348,
+            "count": 0,
+            "parameters": {}
+          },
+          "3": {
+            "value": 1.0,
+            "time_stamp": 1160910720,
+            "count": 0,
+            "parameters": {}
+          },
+          "4": {
+            "value": 1.0,
+            "time_stamp": 1161011962,
+            "count": 0,
+            "parameters": {}
+          },
+          "5": {
+            "value": 1.0,
+            "time_stamp": 1161161338,
+            "count": 0,
+            "parameters": {}
+          },
+          "6": {
+            "value": 1.0,
+            "time_stamp": 1161217158,
+            "count": 0,
+            "parameters": {}
+          }
+        }
+      }
+    },
+    "camp": {
+      "phase": 0,
+      "camping_skill_points": 0,
+      "skill_log": {},
+      "party_skill_log": {},
+      "camp_finish_flashback_class_id": 0
+    },
+    "inbattle": true,
+    "battle": {
+      "before_turn_save": true,
+      "monster_actor_guid_offset": 6,
+      "seed": 1059769316,
+      "round_stall_count": 0,
+      "previous_stall_accelerated": false,
+      "combat_start_additional_effects_applied": true,
+      "enemies": {
+        "0": {
+          "is_hero": false,
+          "data": {
+            "battle_guid": 25,
+            "monster_class": "shambler_tentacle_A",
+            "can_spawn_loot": true,
+            "previous_monster_class": 0,
+            "actor": {
+              "name": "기는 혼돈 추종자",
+              "current_hp": 4.0,
+              "stunned": 0,
+              "dazed": 0,
+              "combat_ready": false,
+              "damage_source_data": 15,
+              "damage_source_type": 6,
+              "damage_type": 4,
+              "colour_variation": -1,
+              "enemy_rank_targets": 0,
+              "friendly_rank_targets": 0,
+              "performing_turn": 2,
+              "controlling_actor_guid": 0,
+              "controlling_duration": 0,
+              "current_mode_id": 0,
+              "rounds_in_ranks": 0,
+              "check_round_ranks": 1,
+              "health_damage_blocks": 0,
+              "buff_group_next_guid": 12,
+              "buff_group": {
+                "0": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_low",
+                  "amount": 0.5,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "1": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_high",
+                  "amount": 0.5,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "2": {
+                  "stat_type": 2,
+                  "stat_sub_type": "protection_rating",
+                  "amount": 0.25,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "3": {
+                  "stat_type": 2,
+                  "stat_sub_type": "speed_rating",
+                  "amount": 3.0,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "4": {
+                  "stat_type": 2,
+                  "stat_sub_type": "attack_rating",
+                  "amount": 0.19999999,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "5": {
+                  "stat_type": 2,
+                  "stat_sub_type": "crit_chance",
+                  "amount": 0.049999997,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "6": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_low",
+                  "amount": 0.5,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "7": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_high",
+                  "amount": 0.5,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "8": {
+                  "stat_type": 2,
+                  "stat_sub_type": "protection_rating",
+                  "amount": 0.25,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "9": {
+                  "stat_type": 2,
+                  "stat_sub_type": "speed_rating",
+                  "amount": 3.0,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "10": {
+                  "stat_type": 2,
+                  "stat_sub_type": "attack_rating",
+                  "amount": 0.19999999,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "11": {
+                  "stat_type": 2,
+                  "stat_sub_type": "crit_chance",
+                  "amount": 0.049999997,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                }
+              },
+              "actor_dot": {}
+            },
+            "monster_brain": {
+              "skill_cooldown_keys": [],
+              "skill_cooldown_values": []
+            }
+          }
+        },
+        "1": {
+          "is_hero": false,
+          "data": {
+            "battle_guid": 20,
+            "monster_class": "shambler_A",
+            "can_spawn_loot": true,
+            "previous_monster_class": 0,
+            "actor": {
+              "name": "기는 혼돈",
+              "current_hp": 58.0,
+              "stunned": 0,
+              "dazed": 0,
+              "combat_ready": false,
+              "damage_source_data": 14,
+              "damage_source_type": 6,
+              "damage_type": 4,
+              "colour_variation": -1,
+              "enemy_rank_targets": 0,
+              "friendly_rank_targets": 0,
+              "performing_turn": 8,
+              "controlling_actor_guid": 0,
+              "controlling_duration": 0,
+              "current_mode_id": 0,
+              "rounds_in_ranks": 0,
+              "check_round_ranks": 6,
+              "health_damage_blocks": 0,
+              "buff_group_next_guid": 3,
+              "buff_group": {
+                "2": {
+                  "stat_type": 2,
+                  "stat_sub_type": "defense_rating",
+                  "amount": -0.19999999,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                }
+              },
+              "actor_dot": {}
+            },
+            "death_class": {
+              "monster_class_id": -1272273434
+            },
+            "monster_brain": {
+              "skill_cooldown_keys": [],
+              "skill_cooldown_values": []
+            }
+          }
+        },
+        "2": {
+          "is_hero": false,
+          "data": {
+            "battle_guid": 23,
+            "monster_class": "shambler_tentacle_A",
+            "can_spawn_loot": true,
+            "previous_monster_class": 0,
+            "actor": {
+              "name": "기는 혼돈 추종자",
+              "current_hp": 8.0,
+              "stunned": 0,
+              "dazed": 0,
+              "combat_ready": false,
+              "damage_source_data": 0,
+              "damage_source_type": 0,
+              "damage_type": 0,
+              "colour_variation": -1,
+              "enemy_rank_targets": 0,
+              "friendly_rank_targets": 0,
+              "performing_turn": 6,
+              "controlling_actor_guid": 0,
+              "controlling_duration": 0,
+              "current_mode_id": 0,
+              "rounds_in_ranks": 2,
+              "check_round_ranks": 8,
+              "health_damage_blocks": 0,
+              "buff_group_next_guid": 36,
+              "buff_group": {
+                "18": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_low",
+                  "amount": 0.5,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "19": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_high",
+                  "amount": 0.5,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "20": {
+                  "stat_type": 2,
+                  "stat_sub_type": "protection_rating",
+                  "amount": 0.25,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "21": {
+                  "stat_type": 2,
+                  "stat_sub_type": "speed_rating",
+                  "amount": 3.0,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "22": {
+                  "stat_type": 2,
+                  "stat_sub_type": "attack_rating",
+                  "amount": 0.19999999,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "23": {
+                  "stat_type": 2,
+                  "stat_sub_type": "crit_chance",
+                  "amount": 0.049999997,
+                  "duration": 1,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "24": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_low",
+                  "amount": 0.5,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "25": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_high",
+                  "amount": 0.5,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "26": {
+                  "stat_type": 2,
+                  "stat_sub_type": "protection_rating",
+                  "amount": 0.25,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "27": {
+                  "stat_type": 2,
+                  "stat_sub_type": "speed_rating",
+                  "amount": 3.0,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "28": {
+                  "stat_type": 2,
+                  "stat_sub_type": "attack_rating",
+                  "amount": 0.19999999,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "29": {
+                  "stat_type": 2,
+                  "stat_sub_type": "crit_chance",
+                  "amount": 0.049999997,
+                  "duration": 2,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "30": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_low",
+                  "amount": 0.5,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "31": {
+                  "stat_type": 3,
+                  "stat_sub_type": "damage_high",
+                  "amount": 0.5,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "32": {
+                  "stat_type": 2,
+                  "stat_sub_type": "protection_rating",
+                  "amount": 0.25,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "33": {
+                  "stat_type": 2,
+                  "stat_sub_type": "speed_rating",
+                  "amount": 3.0,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "34": {
+                  "stat_type": 2,
+                  "stat_sub_type": "attack_rating",
+                  "amount": 0.19999999,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                },
+                "35": {
+                  "stat_type": 2,
+                  "stat_sub_type": "crit_chance",
+                  "amount": 0.049999997,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                }
+              },
+              "actor_dot": {}
+            },
+            "monster_brain": {
+              "skill_cooldown_keys": [],
+              "skill_cooldown_values": []
+            }
+          }
+        }
+      },
+      "controlled_burn_entries": {},
+      "round": 9,
+      "party_surprised": true,
+      "monsters_surprised": false,
+      "retreatattempts": 0,
+      "current_hero_consecutive_miss_acc_buff": 0,
+      "consecutive_hero_stun_counts": {},
+      "consecutive_monster_stun_counts": {},
+      "consecutive_monster_dodges": 0,
+      "consecutive_monster_crits": 0,
+      "initiative": {
+        "heroes": {
+          "0": {
+            "roster_guid": 14,
+            "initiative": 7.001,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          }
+        },
+        "monsters": {
+          "0": {
+            "battle_guid": 23,
+            "initiative": 22.019001,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          },
+          "1": {
+            "battle_guid": 25,
+            "initiative": 21.016,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          },
+          "2": {
+            "battle_guid": 20,
+            "initiative": 6.0,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          }
+        }
+      },
+      "currentturn": 0,
+      "flashback_class_id": 0
+    },
+    "loot": {
+      "queue": {},
+      "queue_items": {
+        "items": {}
+      },
+      "owned_items": {
+        "items": {}
+      }
+    },
+    "has_mash_data": true,
+    "mash": {
+      "conditional_entry_counts": {},
+      "valid_additional_mash_entry_indexes": []
+    },
+    "boss_last_blow_hero_guid": 14,
+    "ancestor_narration_index": 0,
+    "combat_start_turn_act_out_counts": {
+      "attack_self": 1
+    },
+    "raid_finish_quirk_monster_class_ids": [],
+    "number_of_flashbacks": 0
+  }
+}

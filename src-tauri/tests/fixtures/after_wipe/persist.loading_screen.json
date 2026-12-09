@@ -1,0 +1,14 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 3,
+    "background_texture_path": "loading_screen/loading_screen.crypts_0.png",
+    "title_id": 1728176580,
+    "tip_id": 349210997,
+    "narration_entry_id": -858124870,
+    "narration_audio_event_queue_tags": [
+      -630469331,
+      466494951
+    ]
+  }
+}

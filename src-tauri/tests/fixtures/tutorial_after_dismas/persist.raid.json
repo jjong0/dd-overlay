@@ -1,0 +1,340 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 40993,
+    "raid_instance": {
+      "id": "tutorial",
+      "map_name": "",
+      "torch_setting": "",
+      "raid_rules_override": "",
+      "is_plot_quest": true,
+      "type": "explore",
+      "dungeon": "weald",
+      "difficulty": 1,
+      "length": 1,
+      "counted_in_generation": true,
+      "goal_ids": [
+        "tutorial_final_room"
+      ],
+      "progression_goal_ids": 0,
+      "use_default_progression_goals": true,
+      "completion_reward": {
+        "resolve_xp": 2,
+        "resolve_xp_per_wave_kill": 0,
+        "items_definition": {
+          "items": {
+            "0": {
+              "id": "",
+              "type": "gold",
+              "amount": 5000,
+              "added_buffs": 0,
+              "hero_name": "",
+              "previous_trinket_id": "",
+              "did_transform": false,
+              "trinkets_gained_count": 0
+            }
+          }
+        },
+        "additional_threshold_trinket_rewards": {},
+        "max_times_dungeon_xp_awarded": 0
+      },
+      "threshold_rewards": {},
+      "completion_threshold": 0,
+      "is_from_town_event": false,
+      "tutorial_final_room": {},
+      "town_progression_goals": {
+        "town_progression_explore": {
+          "explored_room_count": 1,
+          "target_room_count": 3
+        },
+        "town_progression_battle": {
+          "current_battle_count": 0,
+          "target_battle_count": 2
+        },
+        "town_progression_trait": {
+          "current_trait_count": 0,
+          "target_trait_count": 1
+        },
+        "town_progression_deaths_door": {
+          "current_deaths_door_count": 0,
+          "target_deaths_door_count": 1
+        }
+      }
+    },
+    "in_area": 1111584611,
+    "start_elapsed_time": 0,
+    "teleported": false,
+    "torchlight": 88.0,
+    "ambush_start_torchlight": 0.0,
+    "shard_consume_percent": 0.0,
+    "areatile": 2,
+    "last_room_id": 1097822066,
+    "in_doorway": {
+      "area_to": 1701736302,
+      "tile_to": 0,
+      "implied": true
+    },
+    "party": {
+      "IsMovingLeft()": false,
+      "retreat_room": 1111584611,
+      "heroes": [
+        1,
+        2
+      ],
+      "start_heroes_size": 4,
+      "inventory": {
+        "items": {
+          "0": {
+            "id": "",
+            "type": "provision",
+            "amount": 2,
+            "added_buffs": 0,
+            "hero_name": "",
+            "previous_trinket_id": "",
+            "did_transform": false,
+            "trinkets_gained_count": 0
+          }
+        }
+      },
+      "hunger_room_buffer": 2
+    },
+    "stat_database": {
+      "UNDEFINED": {
+        "count": 0,
+        "entries": {}
+      },
+      "ROOM_VISITED": {
+        "count": 2,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 0,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 8,
+                "data_type": 6,
+                "data": 1097822066
+              }
+            }
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1095556453,
+            "count": 1,
+            "parameters": {
+              "0": {
+                "type": 8,
+                "data_type": 6,
+                "data": 1097822066
+              }
+            }
+          }
+        }
+      },
+      "BATTLE_COMPLETED": {
+        "count": 0,
+        "entries": {}
+      },
+      "HALLWAY_STEP_COMPLETED": {
+        "count": 2,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1141297377,
+            "count": 0,
+            "parameters": {}
+          },
+          "1": {
+            "value": 1.0,
+            "time_stamp": 1141326854,
+            "count": 0,
+            "parameters": {}
+          }
+        }
+      },
+      "MONSTER_DEFEATED": {
+        "count": 0,
+        "entries": {}
+      },
+      "MONSTER_ENCOUNTERED": {
+        "count": 1,
+        "entries": {
+          "0": {
+            "value": 1.0,
+            "time_stamp": 1141326854,
+            "count": 2,
+            "parameters": {
+              "0": {
+                "type": 16,
+                "data_type": 5,
+                "data": 2018656516
+              },
+              "1": {
+                "type": 32,
+                "data_type": 5,
+                "data": 1049327824
+              }
+            }
+          }
+        }
+      },
+      "AMBUSHED": {
+        "count": 0,
+        "entries": {}
+      },
+      "CURIO_INVESTIGATED": {
+        "count": 0,
+        "entries": {}
+      },
+      "TRAIT_APPLIED": {
+        "count": 0,
+        "entries": {}
+      },
+      "DEATHS_DOOR_APPLIED": {
+        "count": 0,
+        "entries": {}
+      }
+    },
+    "camp": {
+      "phase": 0,
+      "camping_skill_points": 0,
+      "skill_log": {},
+      "party_skill_log": {},
+      "camp_finish_flashback_class_id": 0
+    },
+    "inbattle": true,
+    "battle": {
+      "before_turn_save": false,
+      "monster_actor_guid_offset": 1,
+      "seed": 1729680625,
+      "round_stall_count": 0,
+      "previous_stall_accelerated": false,
+      "combat_start_additional_effects_applied": true,
+      "enemies": {
+        "0": {
+          "is_hero": false,
+          "data": {
+            "battle_guid": 8,
+            "monster_class": "brigand_cutthroat_A",
+            "can_spawn_loot": true,
+            "previous_monster_class": 0,
+            "actor": {
+              "name": "살인자 도적",
+              "current_hp": 10.0,
+              "stunned": 0,
+              "dazed": 0,
+              "combat_ready": false,
+              "damage_source_data": 2,
+              "damage_source_type": 6,
+              "damage_type": 4,
+              "colour_variation": -1,
+              "enemy_rank_targets": 0,
+              "friendly_rank_targets": 0,
+              "performing_turn": 0,
+              "controlling_actor_guid": 0,
+              "controlling_duration": 0,
+              "current_mode_id": 0,
+              "rounds_in_ranks": 0,
+              "check_round_ranks": 1,
+              "health_damage_blocks": 0,
+              "buff_group_next_guid": 1,
+              "buff_group": {
+                "0": {
+                  "stat_type": 45,
+                  "stat_sub_type": "",
+                  "amount": 0.04,
+                  "duration": 3,
+                  "duration_type": "after_turn",
+                  "source": 1,
+                  "sourcedata_number": 0,
+                  "rule": 0,
+                  "is_false_rule": false,
+                  "id": "",
+                  "target": 0,
+                  "remove_if_not_active": false,
+                  "remove_on_battle_complete": false,
+                  "ruledata_number": 0,
+                  "ruledata_string": "",
+                  "fx": "",
+                  "is_clear_debuff_valid": true,
+                  "has_description": true,
+                  "source_guid": 0,
+                  "source_class_id": 0,
+                  "damageSourceType": 0,
+                  "guarded_guid": 0
+                }
+              },
+              "actor_dot": {}
+            },
+            "death_class": {
+              "monster_class_id": 2131984264
+            },
+            "monster_brain": {
+              "skill_cooldown_keys": [],
+              "skill_cooldown_values": []
+            }
+          }
+        }
+      },
+      "controlled_burn_entries": {},
+      "round": 1,
+      "party_surprised": false,
+      "monsters_surprised": true,
+      "retreatattempts": 0,
+      "current_hero_consecutive_miss_acc_buff": 0,
+      "consecutive_hero_stun_counts": {},
+      "consecutive_monster_stun_counts": {},
+      "consecutive_monster_dodges": 0,
+      "consecutive_monster_crits": 0,
+      "initiative": {
+        "heroes": {
+          "0": {
+            "roster_guid": 2,
+            "initiative": 10.007,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          },
+          "1": {
+            "roster_guid": 1,
+            "initiative": 6.001,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          }
+        },
+        "monsters": {
+          "0": {
+            "battle_guid": 8,
+            "initiative": 3.0030003,
+            "is_bonus": false,
+            "combat_skill_id_override": 0,
+            "is_daze_deferred": false
+          }
+        }
+      },
+      "currentturn": 0,
+      "flashback_class_id": 0
+    },
+    "loot": {
+      "queue": {},
+      "queue_items": {
+        "items": {}
+      },
+      "owned_items": {
+        "items": {}
+      }
+    },
+    "has_mash_data": true,
+    "mash": {
+      "conditional_entry_counts": {},
+      "valid_additional_mash_entry_indexes": []
+    },
+    "boss_last_blow_hero_guid": 0,
+    "ancestor_narration_index": 0,
+    "combat_start_turn_act_out_counts": {},
+    "raid_finish_quirk_monster_class_ids": [],
+    "number_of_flashbacks": 0
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 513,
+    "nextGuid": 7,
+    "dismissed_hero_count": 0,
+    "heroes": {
+      "1": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 1,
+              "roster.before_on_start_town_visit_status": 1,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 0,
+              "actor": {
+                "name": "레이널드",
+                "current_hp": 33.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": 0,
+                "damage_source_type": 0,
+                "damage_type": 0,
+                "colour_variation": 0,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 0,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 1,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 2,
+                "buff_group": {},
+                "actor_dot": {}
+              },
+              "heroClass": "crusader",
+              "resolveXp": 0,
+              "m_Stress": 0.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": false,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 3,
+              "enemies_killed": 0,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "god_fearing": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "kleptomaniac": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "warrior_of_light": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "smite": 0,
+                  "zealous_accusation": 0,
+                  "stunning_blow": 0,
+                  "bulwark_of_faith": 0
+                },
+                "selected_camping_skills": {
+                  "encourage": 0,
+                  "stand_tall": 0,
+                  "zealous_speech": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false
+            }
+          }
+        }
+      },
+      "2": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 1,
+              "roster.before_on_start_town_visit_status": 1,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 0,
+              "actor": {
+                "name": "디스마스",
+                "current_hp": 23.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": 0,
+                "damage_source_type": 0,
+                "damage_type": 0,
+                "colour_variation": 2,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 1,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 2,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 2,
+                "buff_group": {},
+                "actor_dot": {}
+              },
+              "heroClass": "highwayman",
+              "resolveXp": 0,
+              "m_Stress": 0.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": false,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 3,
+              "enemies_killed": 0,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "hard_noggin": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "known_cheat": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "quick_reflexes": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "opened_vein": 0,
+                  "pistol_shot": 0,
+                  "grape_shot_blast": 0,
+                  "take_aim": 0
+                },
+                "selected_camping_skills": {
+                  "first_aid": 0,
+                  "clean_guns": 0,
+                  "bandits_sense": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false
+            }
+          }
+        }
+      }
+    },
+    "last_party": {
+      "last_party_guids": [
+        -1,
+        -1,
+        2,
+        1
+      ]
+    },
+    "highest_resolve_xp": 0
+  }
+}

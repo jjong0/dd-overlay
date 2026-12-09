@@ -1,0 +1,20 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 1,
+    "tracked_results": {
+      "0": {
+        "prop_name_id": 1044552280,
+        "item_type_hash": 1788022393,
+        "item_id_hash": 932146720,
+        "curio_tracker_id": "summon"
+      },
+      "1": {
+        "prop_name_id": -778689652,
+        "item_type_hash": 1788022393,
+        "item_id_hash": -2103781979,
+        "curio_tracker_id": "no_effect"
+      }
+    }
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 5,
+    "map": {
+      "bounds": [
+        -10.5,
+        10.5,
+        0.0,
+        -10.5
+      ],
+      "populated": true,
+      "entrance_id": 1097822066,
+      "final_room_id": 1701736302,
+      "static_dynamic": {
+        "static_save": {
+          "__revision_dont_touch": 0,
+          "base_root": {
+            "areas": {
+              "rooA": {
+                "id": 1097822066,
+                "kind": 0,
+                "bounds": [
+                  -960.0,
+                  960.0
+                ],
+                "name": "",
+                "torch": true,
+                "door0": {
+                  "area_to": 1111584611,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door1": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door2": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door3": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door4": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door5": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door6": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door7": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "tiles": {
+                  "tile0": {
+                    "type": 3,
+                    "obstacle": -858993460,
+                    "area_id": 1097822066,
+                    "door_to": {
+                      "area_to": 1701736302,
+                      "tile_to": 0,
+                      "implied": true,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -10.5,
+                      -7.0
+                    ],
+                    "texture_id": 0,
+                    "is_texture_override_valid": false,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      960.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  }
+                }
+              },
+              "rooB": {
+                "id": 1114599282,
+                "kind": 0,
+                "bounds": [
+                  -960.0,
+                  960.0
+                ],
+                "name": "",
+                "torch": true,
+                "door0": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door1": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door2": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door3": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door4": {
+                  "area_to": 1111584611,
+                  "tile_to": 5,
+                  "implied": true,
+                  "type": 0
+                },
+                "door5": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door6": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door7": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "tiles": {
+                  "tile0": {
+                    "type": 3,
+                    "cur": 908094902,
+                    "obstacle": -858993460,
+                    "area_id": 1114599282,
+                    "door_to": {
+                      "area_to": 1701736302,
+                      "tile_to": 0,
+                      "implied": true,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -3.5,
+                      -7.0
+                    ],
+                    "texture_id": 1,
+                    "is_texture_override_valid": false,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      960.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  }
+                }
+              },
+              "coAB": {
+                "id": 1111584611,
+                "kind": 1,
+                "bounds": [
+                  -360.0,
+                  3960.0
+                ],
+                "name": "",
+                "torch": true,
+                "door0": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door1": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door2": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door3": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door4": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door5": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door6": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "door7": {
+                  "area_to": 1701736302,
+                  "tile_to": 0,
+                  "implied": true,
+                  "type": 0
+                },
+                "tiles": {
+                  "tile0": {
+                    "type": 2,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1097822066,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -9.5,
+                      -7.0
+                    ],
+                    "texture_id": 200,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      0.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  },
+                  "tile1": {
+                    "type": 1,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1097822066,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -8.5,
+                      -7.0
+                    ],
+                    "texture_id": 103,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      720.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  },
+                  "tile2": {
+                    "type": 1,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1097822066,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -7.5,
+                      -7.0
+                    ],
+                    "texture_id": 104,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      1440.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  },
+                  "tile3": {
+                    "type": 1,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1097822066,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -6.5,
+                      -7.0
+                    ],
+                    "texture_id": 107,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      2160.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  },
+                  "tile4": {
+                    "type": 1,
+                    "cur": 824803909,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1097822066,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -5.5,
+                      -7.0
+                    ],
+                    "texture_id": 109,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      2880.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  },
+                  "tile5": {
+                    "type": 2,
+                    "obstacle": -858993460,
+                    "area_id": 1111584611,
+                    "door_to": {
+                      "area_to": 1114599282,
+                      "tile_to": 0,
+                      "implied": false,
+                      "type": 0
+                    },
+                    "mappos": [
+                      -4.5,
+                      -7.0
+                    ],
+                    "texture_id": 200,
+                    "is_texture_override_valid": true,
+                    "front_texture_id": 0,
+                    "sidepos": [
+                      3600.0,
+                      0.0
+                    ],
+                    "hd_always_accessible": false
+                  }
+                }
+              }
+            },
+            "ext_data": {
+              "tile_textures": {}
+            }
+          }
+        },
+        "areas": {
+          "rooA": {
+            "knowledge": 3,
+            "reversed": false,
+            "tiles": {
+              "tile0": {
+                "light": 0,
+                "content": 0,
+                "curio_prop": 0,
+                "knowledge": 3,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              }
+            }
+          },
+          "rooB": {
+            "knowledge": 1,
+            "reversed": false,
+            "tiles": {
+              "tile0": {
+                "light": 0,
+                "content": 6,
+                "curio_prop": 908094902,
+                "knowledge": 1,
+                "trap": -858993460,
+                "mash_index": 1,
+                "mash_type": 1,
+                "crit_scout": false
+              }
+            }
+          },
+          "coAB": {
+            "knowledge": 3,
+            "reversed": false,
+            "tiles": {
+              "tile0": {
+                "light": 0,
+                "content": 0,
+                "curio_prop": 0,
+                "knowledge": 3,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              },
+              "tile1": {
+                "light": 0,
+                "content": 0,
+                "curio_prop": 0,
+                "knowledge": 3,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              },
+              "tile2": {
+                "light": 0,
+                "content": 1,
+                "curio_prop": 0,
+                "knowledge": 3,
+                "trap": -858993460,
+                "mash_index": 0,
+                "mash_type": 0,
+                "crit_scout": false
+              },
+              "tile3": {
+                "light": 1,
+                "content": 0,
+                "curio_prop": 0,
+                "knowledge": 1,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              },
+              "tile4": {
+                "light": 1,
+                "content": 7,
+                "curio_prop": 824803909,
+                "knowledge": 1,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              },
+              "tile5": {
+                "light": 1,
+                "content": 0,
+                "curio_prop": 0,
+                "knowledge": 1,
+                "trap": -858993460,
+                "mash_index": -1,
+                "mash_type": 7,
+                "crit_scout": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 34,
+    "tampering": {
+      "tampering_manager": {
+        "foundLocalTamperedFile": false,
+        "foundGlobalTamperedFile": false
+      }
+    },
+    "wallet": {
+      "0": {
+        "amount": 5360,
+        "type": "gold"
+      },
+      "1": {
+        "amount": 10,
+        "type": "bust"
+      },
+      "2": {
+        "amount": 12,
+        "type": "portrait"
+      },
+      "3": {
+        "amount": 6,
+        "type": "deed"
+      },
+      "4": {
+        "amount": 11,
+        "type": "crest"
+      }
+    },
+    "trinkets": {
+      "items": {
+        "0": {
+          "id": "disease_charm",
+          "type": "trinket",
+          "amount": 1,
+          "added_buffs": 0,
+          "hero_name": "",
+          "previous_trinket_id": "",
+          "did_transform": false,
+          "trinkets_gained_count": 0
+        }
+      }
+    },
+    "darkest_dungeon_trinket_unlocks": {},
+    "performed_blueprint_correction_check": false,
+    "endless_wave_highscore": 0,
+    "was_endless_wave_highscore_tampered": false,
+    "estate_items": {
+      "items": {}
+    }
+  }
+}

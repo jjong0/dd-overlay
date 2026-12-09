@@ -1,0 +1,2 @@
+# Save fixtures are byte-exact game files (some are binary despite .json)
+src-tauri/tests/fixtures/** -text

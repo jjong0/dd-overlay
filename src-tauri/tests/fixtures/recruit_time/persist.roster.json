@@ -1,0 +1,1307 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 513,
+    "nextGuid": 22,
+    "dismissed_hero_count": 0,
+    "heroes": {
+      "1": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 3,
+              "roster.before_on_start_town_visit_status": 3,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1160859136,
+              "actor": {
+                "name": "레이널드",
+                "current_hp": -1.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": 600127982,
+                "damage_source_type": 5,
+                "damage_type": 4,
+                "colour_variation": 0,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 5,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 1,
+                "check_round_ranks": 2,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 103,
+                "buff_group": {
+                  "69": {
+                    "stat_type": 4,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 1,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "76": {
+                    "stat_type": 4,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 2,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  }
+                },
+                "actor_dot": {}
+              },
+              "heroClass": "crusader",
+              "resolveXp": 4,
+              "m_Stress": 102.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": true,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 53,
+              "enemies_killed": 6,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "irrational",
+              "affliction_severity": 1,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "god_fearing": {
+                  "is_new": false,
+                  "is_locked": true,
+                  "trinketId": 0,
+                  "mission_count": 3,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "hatred_of_beast": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 2,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "kleptomaniac": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 3,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "warrior_of_light": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 3,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "weak_grip": {
+                  "is_new": true,
+                  "is_locked": true,
+                  "trinketId": 0,
+                  "mission_count": 2,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "bad_gambler": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 950,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "last_gasp": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 950,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "ruins_phobe": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "unyielding": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "smite": 0,
+                  "zealous_accusation": 0,
+                  "stunning_blow": 0,
+                  "bulwark_of_faith": 0
+                },
+                "selected_camping_skills": {
+                  "encourage": 0,
+                  "stand_tall": 0,
+                  "zealous_speech": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                954282113,
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "2": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 0,
+              "roster.before_on_start_town_visit_status": 2,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1161302038,
+              "actor": {
+                "name": "디스마스",
+                "current_hp": 23.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": false,
+                "damage_source_data": 0,
+                "damage_source_type": 3,
+                "damage_type": 1,
+                "colour_variation": 2,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 0,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 0,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 27,
+                "buff_group": {},
+                "actor_dot": {}
+              },
+              "heroClass": "highwayman",
+              "resolveXp": 4,
+              "m_Stress": 0.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": false,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 49,
+              "enemies_killed": 8,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "hard_noggin": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 2,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "known_cheat": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 2,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "photomania": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 1,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "quick_reflexes": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 2,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "resolution": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 0,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "opened_vein": 0,
+                  "pistol_shot": 0,
+                  "grape_shot_blast": 0,
+                  "take_aim": 0
+                },
+                "selected_camping_skills": {
+                  "first_aid": 0,
+                  "clean_guns": 0,
+                  "bandits_sense": 0
+                }
+              },
+              "trinkets": {
+                "items": {
+                  "0": {
+                    "id": "slippery_boots",
+                    "type": "trinket",
+                    "amount": 1,
+                    "added_buffs": 0,
+                    "hero_name": "",
+                    "previous_trinket_id": "",
+                    "did_transform": false,
+                    "trinkets_gained_count": 0
+                  }
+                }
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                954282113,
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "8": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 0,
+              "roster.before_on_start_town_visit_status": 0,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1158357370,
+              "actor": {
+                "name": "휴고닌",
+                "current_hp": 22.8,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": false,
+                "damage_source_data": 0,
+                "damage_source_type": 3,
+                "damage_type": 1,
+                "colour_variation": 2,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 0,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 0,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 14,
+                "buff_group": {},
+                "actor_dot": {}
+              },
+              "heroClass": "vestal",
+              "resolveXp": 2,
+              "m_Stress": 50.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": false,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 43,
+              "enemies_killed": 4,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "back_tracker": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "hatred_of_beast": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "soft": {
+                  "is_new": true,
+                  "is_locked": true,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "thin_blooded": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "slayer_of_beast": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "mace_bash": 0,
+                  "judgement": 0,
+                  "divine_grace": 0,
+                  "gods_comfort": 0
+                },
+                "selected_camping_skills": {
+                  "encourage": 0,
+                  "chant": 0,
+                  "sanctuary": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "7": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 0,
+              "roster.before_on_start_town_visit_status": 2,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1161302038,
+              "actor": {
+                "name": "비우스폰",
+                "current_hp": 19.8,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": false,
+                "damage_source_data": -1386247610,
+                "damage_source_type": 5,
+                "damage_type": 4,
+                "colour_variation": 0,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 0,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 0,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 21,
+                "buff_group": {},
+                "actor_dot": {}
+              },
+              "heroClass": "plague_doctor",
+              "resolveXp": 2,
+              "m_Stress": 19.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": false,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 43,
+              "enemies_killed": 1,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "fear_of_man": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "kleptomaniac": {
+                  "is_new": true,
+                  "is_locked": true,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "slugger": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -373836407,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "quickdraw": {
+                  "is_new": false,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "plague_grenade": 0,
+                  "blinding_gas": 0,
+                  "battlefield_medicine": 0,
+                  "disorienting_blast": 0
+                },
+                "selected_camping_skills": {
+                  "first_aid": 0,
+                  "experimental_vapours": 0,
+                  "self_medicate": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "14": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 3,
+              "roster.before_on_start_town_visit_status": 3,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1161299932,
+              "actor": {
+                "name": "타온",
+                "current_hp": -1.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": 0,
+                "damage_source_type": 0,
+                "damage_type": 12,
+                "colour_variation": 3,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 8,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 1,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 40,
+                "buff_group": {
+                  "8": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 1,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "32": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 4,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "38": {
+                    "stat_type": 4,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 3,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  }
+                },
+                "actor_dot": {}
+              },
+              "heroClass": "vestal",
+              "resolveXp": 0,
+              "m_Stress": 200.0,
+              "is_death_heart_attack_completed": true,
+              "visited_deaths_door": true,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": true,
+              "backer_hero": false,
+              "steps_taken": 4,
+              "enemies_killed": 2,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 2,
+              "affliction_type_id": "irrational",
+              "affliction_severity": 1,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "hatred_of_eldritch": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "scattering": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "witness": {
+                  "is_new": true,
+                  "is_locked": true,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "automatonophobia": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "judgement": 0,
+                  "divine_grace": 0,
+                  "gods_comfort": 0,
+                  "gods_illumination": 0
+                },
+                "selected_camping_skills": {
+                  "encourage": 0,
+                  "bless": 0,
+                  "chant": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "15": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 3,
+              "roster.before_on_start_town_visit_status": 3,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1161144694,
+              "actor": {
+                "name": "린드베이",
+                "current_hp": -1.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": 600127982,
+                "damage_source_type": 5,
+                "damage_type": 4,
+                "colour_variation": 3,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 7,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 0,
+                "rounds_in_ranks": 0,
+                "check_round_ranks": 2,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 50,
+                "buff_group": {
+                  "24": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 1,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "44": {
+                    "stat_type": 3,
+                    "stat_sub_type": "damage_low",
+                    "amount": 0.25,
+                    "duration": 3,
+                    "duration_type": "after_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  },
+                  "45": {
+                    "stat_type": 3,
+                    "stat_sub_type": "damage_high",
+                    "amount": 0.25,
+                    "duration": 3,
+                    "duration_type": "after_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  },
+                  "46": {
+                    "stat_type": 2,
+                    "stat_sub_type": "attack_rating",
+                    "amount": 0.06,
+                    "duration": 3,
+                    "duration_type": "after_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  },
+                  "47": {
+                    "stat_type": 3,
+                    "stat_sub_type": "damage_low",
+                    "amount": 0.14999999,
+                    "duration": -1,
+                    "duration_type": "after_turn",
+                    "source": 2,
+                    "sourcedata_number": 0,
+                    "rule": 14,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "unholy",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  },
+                  "48": {
+                    "stat_type": 3,
+                    "stat_sub_type": "damage_high",
+                    "amount": 0.14999999,
+                    "duration": -1,
+                    "duration_type": "after_turn",
+                    "source": 2,
+                    "sourcedata_number": 0,
+                    "rule": 14,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "unholy",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  }
+                },
+                "actor_dot": {}
+              },
+              "heroClass": "vestal",
+              "resolveXp": 0,
+              "m_Stress": 41.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": true,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 4,
+              "enemies_killed": 0,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 3,
+              "affliction_type_id": "",
+              "affliction_severity": 0,
+              "virtue_type_id": "focused",
+              "provisions_consumed": 0,
+              "quirks": {
+                "back_tracker": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "tough": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "egomania": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "god_fearing": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "winded": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "dazzling_light": 0,
+                  "divine_grace": 0,
+                  "gods_comfort": 0,
+                  "gods_hand": 0
+                },
+                "selected_camping_skills": {
+                  "first_aid": 0,
+                  "pray": 0,
+                  "sanctuary": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                -630469331
+              ]
+            }
+          }
+        }
+      },
+      "16": {
+        "hero_file_data": {
+          "raw_data": {
+            "__revision_dont_touch": 0,
+            "base_root": {
+              "roster.status": 3,
+              "roster.before_on_start_town_visit_status": 3,
+              "roster.missing_duration": 0,
+              "roster.story_variation": 0,
+              "roster.missing_from": 0,
+              "roster.building_name": "",
+              "roster.timestamp": 1161214284,
+              "actor": {
+                "name": "마르텔",
+                "current_hp": -1.0,
+                "stunned": 0,
+                "dazed": 0,
+                "combat_ready": true,
+                "damage_source_data": -2111703327,
+                "damage_source_type": 5,
+                "damage_type": 4,
+                "colour_variation": 2,
+                "enemy_rank_targets": 0,
+                "friendly_rank_targets": 0,
+                "performing_turn": 7,
+                "controlling_actor_guid": 0,
+                "controlling_duration": 0,
+                "current_mode_id": 838340065,
+                "rounds_in_ranks": 1,
+                "check_round_ranks": 1,
+                "health_damage_blocks": 0,
+                "buff_group_next_guid": 54,
+                "buff_group": {
+                  "12": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 1,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "31": {
+                    "stat_type": 2,
+                    "stat_sub_type": "speed_rating",
+                    "amount": -4.0,
+                    "duration": 2,
+                    "duration_type": "after_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 0,
+                    "source_class_id": 0,
+                    "damageSourceType": 0,
+                    "guarded_guid": 0
+                  },
+                  "37": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 2,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  },
+                  "48": {
+                    "stat_type": 5,
+                    "stat_sub_type": "",
+                    "amount": 2.0,
+                    "duration": 3,
+                    "duration_type": "before_turn",
+                    "source": 1,
+                    "sourcedata_number": 0,
+                    "rule": 0,
+                    "is_false_rule": false,
+                    "id": "",
+                    "target": 0,
+                    "remove_if_not_active": false,
+                    "remove_on_battle_complete": false,
+                    "ruledata_number": 0,
+                    "ruledata_string": "",
+                    "fx": "",
+                    "is_clear_debuff_valid": true,
+                    "has_description": true,
+                    "source_guid": 20,
+                    "source_class_id": 600127982,
+                    "damageSourceType": 5,
+                    "guarded_guid": 0
+                  }
+                },
+                "actor_dot": {},
+                "battle_limited_combat_skill_uses": {
+                  "1269346748": 2
+                }
+              },
+              "heroClass": "abomination",
+              "resolveXp": 0,
+              "m_Stress": 164.0,
+              "is_death_heart_attack_completed": false,
+              "visited_deaths_door": true,
+              "deaths_door_enter_effect_round_cooldown": 0,
+              "has_had_heart_attack": false,
+              "backer_hero": false,
+              "steps_taken": 4,
+              "enemies_killed": 1,
+              "weapon_rank": 0,
+              "armour_rank": 0,
+              "dd_test_survived": 0,
+              "affliction_type_id": "irrational",
+              "affliction_severity": 1,
+              "virtue_type_id": "",
+              "provisions_consumed": 0,
+              "quirks": {
+                "slayer_of_unholy": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "egomania": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "sensitive_to_light": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": -1359694759,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                },
+                "god_fearing": {
+                  "is_new": true,
+                  "is_locked": false,
+                  "trinketId": 0,
+                  "mission_count": 949,
+                  "replaces_quirk": 0,
+                  "replaces_quirk_viewed": false,
+                  "evolution_duration_remaining": 0
+                }
+              },
+              "skills": {
+                "selected_combat_skills": {
+                  "transform": 0,
+                  "manacles": 0,
+                  "vomit": 0,
+                  "absolution": 0,
+                  "rake": 0,
+                  "rage": 0,
+                  "slam": 0
+                },
+                "selected_camping_skills": {
+                  "encourage": 0,
+                  "psych_up": 0,
+                  "the_quickening": 0
+                }
+              },
+              "trinkets": {
+                "items": {}
+              },
+              "has_item_Tracking": true,
+              "item_tracking": {
+                "supply": {}
+              },
+              "number_of_successful_darkest_dungeon_quests": 0,
+              "is_from_town_event": false,
+              "dungeon_history": [
+                -630469331
+              ]
+            }
+          }
+        }
+      }
+    },
+    "last_party": {
+      "last_party_guids": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "highest_resolve_xp": 4
+  }
+}

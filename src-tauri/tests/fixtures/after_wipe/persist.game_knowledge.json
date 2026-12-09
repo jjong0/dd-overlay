@@ -1,0 +1,25 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 1,
+    "combat_skills": {
+      "cultist_incantation": {},
+      "point_blank_shot": {},
+      "sword_strike": {},
+      "cultist_push": {},
+      "blunderbuss_shot": {},
+      "crossbow_shot": {},
+      "axe_strike": {},
+      "double_slice": {},
+      "tempting_goblet": {},
+      "cudgel": {},
+      "shield_bash": {},
+      "brawler_claw": {}
+    },
+    "played_video_list": [],
+    "dungeons_unlocked": [
+      954282113,
+      -630469331
+    ]
+  }
+}

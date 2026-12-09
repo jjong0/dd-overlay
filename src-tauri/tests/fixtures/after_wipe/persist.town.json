@@ -1,0 +1,339 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 513,
+    "buildings": {
+      "nomad_wagon": {
+        "activities": {},
+        "store": {
+          "trinket_supply": {
+            "inventory": {
+              "items": {
+                "0": {
+                  "id": "stun_charm",
+                  "type": "trinket",
+                  "amount": 1,
+                  "added_buffs": 0,
+                  "hero_name": "",
+                  "previous_trinket_id": "",
+                  "did_transform": false,
+                  "trinkets_gained_count": 0
+                },
+                "1": {
+                  "id": "health_stone",
+                  "type": "trinket",
+                  "amount": 1,
+                  "added_buffs": 0,
+                  "hero_name": "",
+                  "previous_trinket_id": "",
+                  "did_transform": false,
+                  "trinkets_gained_count": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "sanitarium": {
+        "activities": {
+          "treatment": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "quirk_treatment": {
+              "0": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "1": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "2": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              }
+            }
+          },
+          "disease_treatment": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "quirk_treatment": {
+              "0": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "1": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "2": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              }
+            }
+          }
+        },
+        "store": {}
+      },
+      "abbey": {
+        "activities": {
+          "meditation": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "prayer": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "flagellation": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          }
+        },
+        "store": {}
+      },
+      "fight": {},
+      "guild": {},
+      "hamlet": {},
+      "camping_trainer": {},
+      "statue": {},
+      "tavern": {
+        "activities": {
+          "bar": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": 0,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "gambling": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "brothel": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          }
+        },
+        "store": {}
+      },
+      "rankings": {},
+      "graveyard": {},
+      "stage_coach": {
+        "activities": {},
+        "store": {
+          "hero_recruit": {
+            "generated": {},
+            "deck_history_version_0": {
+              "1609830614": {
+                "count": 1
+              },
+              "1994785473": {
+                "count": 1
+              },
+              "2916818447": {
+                "count": 3
+              },
+              "3708729584": {
+                "count": 2
+              },
+              "4097579818": {
+                "count": 1
+              }
+            }
+          }
+        }
+      },
+      "circus": {},
+      "prize_booth": {},
+      "dueling_grounds": {},
+      "blacksmith": {},
+      "banner_customization": {}
+    }
+  }
+}

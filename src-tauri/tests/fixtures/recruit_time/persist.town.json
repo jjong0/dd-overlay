@@ -1,0 +1,613 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 513,
+    "buildings": {
+      "nomad_wagon": {
+        "activities": {},
+        "store": {
+          "trinket_supply": {
+            "inventory": {
+              "items": {
+                "0": {
+                  "id": "stun_charm",
+                  "type": "trinket",
+                  "amount": 1,
+                  "added_buffs": 0,
+                  "hero_name": "",
+                  "previous_trinket_id": "",
+                  "did_transform": false,
+                  "trinkets_gained_count": 0
+                },
+                "1": {
+                  "id": "health_stone",
+                  "type": "trinket",
+                  "amount": 1,
+                  "added_buffs": 0,
+                  "hero_name": "",
+                  "previous_trinket_id": "",
+                  "did_transform": false,
+                  "trinkets_gained_count": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "sanitarium": {
+        "activities": {
+          "treatment": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "quirk_treatment": {
+              "0": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "1": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "2": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              }
+            }
+          },
+          "disease_treatment": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "quirk_treatment": {
+              "0": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "1": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              },
+              "2": {
+                "positive_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "negative_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                },
+                "disease_quirk": {
+                  "quirk_treatment": "",
+                  "quirk_treatment_action": 0
+                }
+              }
+            }
+          }
+        },
+        "store": {}
+      },
+      "abbey": {
+        "activities": {
+          "meditation": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "prayer": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "flagellation": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          }
+        },
+        "store": {}
+      },
+      "fight": {},
+      "guild": {},
+      "hamlet": {},
+      "camping_trainer": {},
+      "statue": {},
+      "tavern": {
+        "activities": {
+          "bar": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": 0,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "gambling": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          },
+          "brothel": {
+            "0": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "1": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            },
+            "2": {
+              "hero": 0,
+              "visitsRemaining": 0,
+              "resident_occupied": -1,
+              "is_side_effect_result": false
+            }
+          }
+        },
+        "store": {}
+      },
+      "rankings": {},
+      "graveyard": {},
+      "stage_coach": {
+        "activities": {},
+        "store": {
+          "hero_recruit": {
+            "generated": {
+              "19": {
+                "rescued": false,
+                "actor": {
+                  "name": "프리보이",
+                  "current_hp": 27.0,
+                  "stunned": 0,
+                  "dazed": 0,
+                  "combat_ready": false,
+                  "damage_source_data": 0,
+                  "damage_source_type": 0,
+                  "damage_type": 0,
+                  "colour_variation": 2,
+                  "enemy_rank_targets": 0,
+                  "friendly_rank_targets": 0,
+                  "performing_turn": 0,
+                  "controlling_actor_guid": 0,
+                  "controlling_duration": 0,
+                  "current_mode_id": 0,
+                  "rounds_in_ranks": 0,
+                  "check_round_ranks": 0,
+                  "health_damage_blocks": 0,
+                  "buff_group_next_guid": 4,
+                  "buff_group": {},
+                  "actor_dot": {}
+                },
+                "heroClass": "arbalest",
+                "resolveXp": 0,
+                "m_Stress": 0.0,
+                "is_death_heart_attack_completed": false,
+                "visited_deaths_door": false,
+                "deaths_door_enter_effect_round_cooldown": 0,
+                "has_had_heart_attack": false,
+                "backer_hero": false,
+                "steps_taken": 0,
+                "enemies_killed": 0,
+                "weapon_rank": 0,
+                "armour_rank": 0,
+                "dd_test_survived": 0,
+                "affliction_type_id": "",
+                "affliction_severity": 0,
+                "virtue_type_id": "",
+                "provisions_consumed": 0,
+                "quirks": {
+                  "cove_adventurer": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  },
+                  "night_blindness": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  },
+                  "warren_phobe": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  }
+                },
+                "skills": {
+                  "selected_combat_skills": {
+                    "sniper_shot": 0,
+                    "suppressing_fire": 0,
+                    "battlefield_bandage": 0,
+                    "flare": 0
+                  },
+                  "selected_camping_skills": {
+                    "first_aid": 0,
+                    "marching_plan": 0,
+                    "restring_crossbow": 0
+                  }
+                },
+                "trinkets": {
+                  "items": {}
+                },
+                "has_item_Tracking": true,
+                "item_tracking": {
+                  "supply": {}
+                },
+                "number_of_successful_darkest_dungeon_quests": 0,
+                "is_from_town_event": false
+              },
+              "20": {
+                "rescued": false,
+                "actor": {
+                  "name": "거르니",
+                  "current_hp": 21.0,
+                  "stunned": 0,
+                  "dazed": 0,
+                  "combat_ready": false,
+                  "damage_source_data": 0,
+                  "damage_source_type": 0,
+                  "damage_type": 0,
+                  "colour_variation": 0,
+                  "enemy_rank_targets": 0,
+                  "friendly_rank_targets": 0,
+                  "performing_turn": 0,
+                  "controlling_actor_guid": 0,
+                  "controlling_duration": 0,
+                  "current_mode_id": 0,
+                  "rounds_in_ranks": 0,
+                  "check_round_ranks": 0,
+                  "health_damage_blocks": 0,
+                  "buff_group_next_guid": 4,
+                  "buff_group": {},
+                  "actor_dot": {}
+                },
+                "heroClass": "houndmaster",
+                "resolveXp": 0,
+                "m_Stress": 0.0,
+                "is_death_heart_attack_completed": false,
+                "visited_deaths_door": false,
+                "deaths_door_enter_effect_round_cooldown": 0,
+                "has_had_heart_attack": false,
+                "backer_hero": false,
+                "steps_taken": 0,
+                "enemies_killed": 0,
+                "weapon_rank": 0,
+                "armour_rank": 0,
+                "dd_test_survived": 0,
+                "affliction_type_id": "",
+                "affliction_severity": 0,
+                "virtue_type_id": "",
+                "provisions_consumed": 0,
+                "quirks": {
+                  "clotter": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  },
+                  "weald_tactician": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  },
+                  "thin_blooded": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  }
+                },
+                "skills": {
+                  "selected_combat_skills": {
+                    "hounds_rush": 0,
+                    "howl": 0,
+                    "guard_dog": 0,
+                    "lick_wounds": 0
+                  },
+                  "selected_camping_skills": {
+                    "first_aid": 0,
+                    "therapy_dog": 0,
+                    "pet_the_hound": 0
+                  }
+                },
+                "trinkets": {
+                  "items": {}
+                },
+                "has_item_Tracking": true,
+                "item_tracking": {
+                  "supply": {}
+                },
+                "number_of_successful_darkest_dungeon_quests": 0,
+                "is_from_town_event": false
+              },
+              "21": {
+                "rescued": false,
+                "actor": {
+                  "name": "세나퐁",
+                  "current_hp": 22.0,
+                  "stunned": 0,
+                  "dazed": 0,
+                  "combat_ready": false,
+                  "damage_source_data": 0,
+                  "damage_source_type": 0,
+                  "damage_type": 0,
+                  "colour_variation": 0,
+                  "enemy_rank_targets": 0,
+                  "friendly_rank_targets": 0,
+                  "performing_turn": 0,
+                  "controlling_actor_guid": 0,
+                  "controlling_duration": 0,
+                  "current_mode_id": 0,
+                  "rounds_in_ranks": 0,
+                  "check_round_ranks": 0,
+                  "health_damage_blocks": 0,
+                  "buff_group_next_guid": 2,
+                  "buff_group": {},
+                  "actor_dot": {}
+                },
+                "heroClass": "plague_doctor",
+                "resolveXp": 0,
+                "m_Stress": 0.0,
+                "is_death_heart_attack_completed": false,
+                "visited_deaths_door": false,
+                "deaths_door_enter_effect_round_cooldown": 0,
+                "has_had_heart_attack": false,
+                "backer_hero": false,
+                "steps_taken": 0,
+                "enemies_killed": 0,
+                "weapon_rank": 0,
+                "armour_rank": 0,
+                "dd_test_survived": 0,
+                "affliction_type_id": "",
+                "affliction_severity": 0,
+                "virtue_type_id": "",
+                "provisions_consumed": 0,
+                "quirks": {
+                  "hard_skinned": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  },
+                  "flawed_release": {
+                    "is_new": true,
+                    "is_locked": false,
+                    "trinketId": 0,
+                    "mission_count": -1359694760,
+                    "replaces_quirk": 0,
+                    "replaces_quirk_viewed": false,
+                    "evolution_duration_remaining": 0
+                  }
+                },
+                "skills": {
+                  "selected_combat_skills": {
+                    "noxious_blast": 0,
+                    "plague_grenade": 0,
+                    "emboldening_vapours": 0,
+                    "disorienting_blast": 0
+                  },
+                  "selected_camping_skills": {
+                    "first_aid": 0,
+                    "preventative_medicine": 0,
+                    "self_medicate": 0
+                  }
+                },
+                "trinkets": {
+                  "items": {}
+                },
+                "has_item_Tracking": true,
+                "item_tracking": {
+                  "supply": {}
+                },
+                "number_of_successful_darkest_dungeon_quests": 0,
+                "is_from_town_event": false
+              }
+            },
+            "deck_history_version_0": {
+              "1609830614": {
+                "count": 1
+              },
+              "1994785473": {
+                "count": 1
+              },
+              "2916818447": {
+                "count": 3
+              },
+              "3708729584": {
+                "count": 2
+              },
+              "4097579818": {
+                "count": 1
+              }
+            }
+          }
+        }
+      },
+      "circus": {},
+      "prize_booth": {},
+      "dueling_grounds": {},
+      "blacksmith": {},
+      "banner_customization": {}
+    }
+  }
+}

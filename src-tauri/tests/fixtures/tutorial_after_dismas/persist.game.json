@@ -1,0 +1,76 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 2,
+    "totalelapsed": 1141616526,
+    "inraid": true,
+    "raiddungeon": "tutorial",
+    "raid_save": "",
+    "estatename": "다키스트",
+    "game_mode": "radiant",
+    "date_time": "2026-12-02 13:19:51",
+    "dd_options_altered": true,
+    "profile_options": {
+      "values": {
+        "quest_select_warnings": [
+          true,
+          true
+        ],
+        "provision_warnings": [
+          true,
+          true
+        ],
+        "deck_based_stage_coach": [
+          true,
+          true
+        ],
+        "curio_tracker": [
+          true,
+          true
+        ],
+        "dd_mode": [
+          true,
+          false
+        ],
+        "corpses": [
+          true,
+          true
+        ],
+        "stall_penalty": [
+          true,
+          true
+        ],
+        "deaths_door_recovery_debuffs": [
+          true,
+          true
+        ],
+        "retreats_can_fail": [
+          true,
+          true
+        ],
+        "multiplied_enemy_crits": [
+          true,
+          true
+        ],
+        "town_events": "normal",
+        "never_again": "permissive"
+      }
+    },
+    "persistent_ugcs": {},
+    "presented_dlc": {
+      "dlc": {
+        "0": {
+          "name": "arena_mp",
+          "source": "dlc"
+        }
+      }
+    },
+    "dlc_init": true,
+    "dlc": {
+      "0": {
+        "name": "arena_mp",
+        "source": "dlc"
+      }
+    }
+  }
+}

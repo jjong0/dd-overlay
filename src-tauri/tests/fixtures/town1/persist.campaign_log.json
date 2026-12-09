@@ -1,0 +1,208 @@
+{
+  "__revision_dont_touch": 1860239360,
+  "base_root": {
+    "version": 2,
+    "chapters": {
+      "1": {
+        "chapterIndex": 1,
+        "0": {
+          "rtti": 14865927,
+          "trinket_feedback_data": {}
+        },
+        "1": {
+          "rtti": -1528351878,
+          "heroes": {
+            "0": {
+              "name": "레이널드",
+              "class": 1181166609,
+              "died": false,
+              "guid": 1
+            },
+            "1": {
+              "name": "디스마스",
+              "class": 2094671029,
+              "died": false,
+              "guid": 2
+            }
+          }
+        },
+        "2": {
+          "rtti": -579125384,
+          "name": "레이널드",
+          "class": 1181166609,
+          "guid": 1,
+          "level": 1
+        },
+        "3": {
+          "rtti": -579125384,
+          "name": "디스마스",
+          "class": 2094671029,
+          "guid": 2,
+          "level": 1
+        },
+        "4": {
+          "rtti": 1114009654,
+          "dungeon_id": -630469331,
+          "level": 0
+        },
+        "5": {
+          "rtti": -37270005,
+          "trees": {
+            "0": {
+              "tree": 802358465,
+              "level": 1
+            },
+            "1": {
+              "tree": -188906476,
+              "level": 1
+            }
+          },
+          "id": -1988719415,
+          "percent": 0.14285715,
+          "unlocked": false
+        },
+        "6": {
+          "rtti": 2006063882,
+          "heroes": {
+            "0": {
+              "name": "레이널드",
+              "class": 1181166609,
+              "died": false,
+              "guid": 1
+            },
+            "1": {
+              "name": "디스마스",
+              "class": 2094671029,
+              "died": false,
+              "guid": 2
+            },
+            "2": {
+              "name": "크로크",
+              "class": -586237712,
+              "died": false,
+              "guid": 7
+            },
+            "3": {
+              "name": "노이프마르헤",
+              "class": -1378148849,
+              "died": false,
+              "guid": 8
+            }
+          },
+          "quest_id": -378081950,
+          "quest": 466494951,
+          "dungeon_type": -630469331,
+          "difficulty": 1,
+          "length": 1,
+          "start": true,
+          "success": false,
+          "is_wave": false,
+          "endless_wave": false,
+          "score": 0,
+          "is_highscore": false
+        }
+      },
+      "2": {
+        "chapterIndex": 2,
+        "0": {
+          "rtti": 2006063882,
+          "heroes": {
+            "0": {
+              "name": "레이널드",
+              "class": 1181166609,
+              "died": false,
+              "guid": 1
+            },
+            "1": {
+              "name": "디스마스",
+              "class": 2094671029,
+              "died": false,
+              "guid": 2
+            },
+            "2": {
+              "name": "크로크",
+              "class": -586237712,
+              "died": false,
+              "guid": 7
+            },
+            "3": {
+              "name": "노이프마르헤",
+              "class": -1378148849,
+              "died": false,
+              "guid": 8
+            }
+          },
+          "quest_id": -378081950,
+          "quest": 466494951,
+          "dungeon_type": -630469331,
+          "difficulty": 1,
+          "length": 1,
+          "start": false,
+          "success": true,
+          "is_wave": false,
+          "endless_wave": false,
+          "score": 0,
+          "is_highscore": false
+        },
+        "1": {
+          "rtti": 14865927,
+          "trinket_feedback_data": {}
+        },
+        "2": {
+          "rtti": -579125384,
+          "name": "노이프마르헤",
+          "class": -1378148849,
+          "guid": 8,
+          "level": 1
+        },
+        "3": {
+          "rtti": -579125384,
+          "name": "크로크",
+          "class": -586237712,
+          "guid": 7,
+          "level": 1
+        },
+        "4": {
+          "rtti": 1114009654,
+          "dungeon_id": -630469331,
+          "level": 1
+        },
+        "5": {
+          "rtti": -37270005,
+          "trees": {
+            "0": {
+              "tree": 880614383,
+              "level": 1
+            },
+            "1": {
+              "tree": 749215772,
+              "level": 1
+            }
+          },
+          "id": 780247359,
+          "percent": 0.11111111,
+          "unlocked": true
+        },
+        "6": {
+          "rtti": -37270005,
+          "trees": {},
+          "id": 2049270936,
+          "percent": 0.0,
+          "unlocked": true
+        },
+        "7": {
+          "rtti": -37270005,
+          "trees": {},
+          "id": -702562263,
+          "percent": 0.0,
+          "unlocked": true
+        },
+        "8": {
+          "rtti": 844919810,
+          "town_event_result_id": -451081646
+        }
+      }
+    },
+    "total_weeks": 3
+  }
+}
