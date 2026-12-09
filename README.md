@@ -2,6 +2,76 @@
 
 Darkest Dungeon 1 공략 오버레이 (Tauri v2 + React + TypeScript + Vite).
 
+세이브 파일을 실시간으로 읽어 영웅 상태, 원정 정보, 전투 계산기, 행동 추천, 영지 할 일, 호기심 물체 판정을 보여주고, 게임 화면 위에 HUD로 띄웁니다. 세이브 파일은 읽기만 하며 수정하지 않습니다.
+
+## 설치
+
+현재는 소스에서 빌드해 설치합니다. 처음 한 번만 준비하면 이후에는 만들어진 실행 파일만 쓰면 됩니다.
+
+### 요구 사항
+
+- **Windows 10/11** (HUD와 게임 창 추적은 Windows 전용)
+- **Darkest Dungeon 1** (Steam 버전). 게임 화면 모드는 **창 모드 또는 테두리 없는 창 모드**여야 합니다. 전체화면(독점) 모드에서는 오버레이와 HUD가 게임에 가려집니다.
+- 빌드 도구
+  - [Node.js](https://nodejs.org/) 20 이상
+  - [Rust](https://rustup.rs/) stable (MSVC 툴체인)
+  - [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) ("C++를 사용한 데스크톱 개발" 워크로드)
+  - WebView2 런타임 (Windows 10/11에는 보통 이미 설치되어 있음)
+
+PowerShell에서 winget으로 한 번에 설치할 수 있습니다.
+
+```powershell
+winget install OpenJS.NodeJS.LTS
+winget install Rustlang.Rustup
+winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
+```
+
+설치 후에는 새 터미널을 열어야 `node`, `cargo` 명령이 인식됩니다.
+
+### 빌드
+
+```powershell
+git clone https://github.com/jjong0/dd-overlay.git
+cd dd-overlay
+npm install
+npm run tauri build -- --no-bundle
+```
+
+처음 빌드는 Rust 의존성 컴파일 때문에 몇 분 걸립니다. 완료되면 실행 파일이 여기에 생깁니다.
+
+```
+src-tauri\target\release\dd-overlay.exe
+```
+
+이 파일을 원하는 곳에 두고 실행하면 됩니다(바탕화면 바로가기를 만들어 두면 편합니다). 설치 프로그램(.msi/.exe)이 필요하면 `--no-bundle` 없이 `npm run tauri build`를 실행하세요. `src-tauri\target\release\bundle\` 아래에 만들어집니다.
+
+### 처음 실행할 때
+
+1. `dd-overlay.exe`를 실행하면 화면 왼쪽 위에 오버레이 창이 뜹니다(작업표시줄에는 나오지 않음).
+2. **설정** 탭에서
+   - **세이브 폴더:** "자동 탐색"을 누르고 목록에서 `...\Steam\userdata\<숫자>\262060\remote\profile_N`을 고릅니다. 여러 개면 지금 플레이 중인 프로필(보통 `profile_0`)을 고르세요.
+   - **게임 설치 폴더:** 비워 두면 Steam 라이브러리에서 자동으로 찾습니다. 못 찾으면 `...\steamapps\common\DarkestDungeon`을 지정하세요.
+   - "앱 시작 시 자동으로 감시 시작"을 켜고 **설정 저장 → 감시 시작**을 누릅니다.
+3. 게임을 플레이하면 세이브가 저장될 때마다 화면이 갱신됩니다. 원정에 나가면 원정 탭으로, 돌아오면 영지 탭으로 자동 전환됩니다.
+
+### 단축키
+
+| 키 | 기능 |
+|---|---|
+| F8 | 오버레이 창 클릭 통과 켜기/끄기 (켜져 있으면 창이 클릭되지 않음) |
+| F9 | 게임 화면 HUD 켜기/끄기 |
+
+HUD의 적·영웅 머리 위 표시가 어긋나면, 전투 중에 설정 탭의 **게임 화면 HUD → 위치 보정 표시**를 켜고 좌우·상하·간격 슬라이더로 맞추세요.
+
+### 데이터 위치
+
+- 설정: `%APPDATA%\com.ddoverlay.app\settings.json`
+- 세이브 변경 로그: `%APPDATA%\com.ddoverlay.app\logs` (설정에서 변경 가능)
+
+### 제거
+
+`dd-overlay.exe`와 위의 `%APPDATA%\com.ddoverlay.app` 폴더를 지우면 됩니다.
+
 ## 1단계: 세이브 감시 도구
 
 - 투명 / 테두리 없음 / 항상 위 / 작업표시줄 숨김 창. 타이틀바를 드래그해 이동합니다.
@@ -176,14 +246,14 @@ Darkest Dungeon 1 공략 오버레이 (Tauri v2 + React + TypeScript + Vite).
   - 영지: 오른쪽 위에 이번 주 할 일 요약
 - **켜기/끄기:** F9로 전환하고, 설정 탭에서 위치(좌우·상하·간격)를 보정할 수 있습니다. "위치 보정 표시"를 켜면 각 열 자리에 표시가 나타납니다.
 
-## 실행
+## 개발 모드 실행
 
 ```powershell
 npm install
 npm run tauri dev
 ```
 
-요구 사항: Rust stable(MSVC), Node 20 이상. Node 20.18 호환을 위해 Vite 6을 사용합니다. Node를 20.19 이상으로 올리면 Vite 7/8로 업그레이드할 수 있습니다.
+개발 모드에서는 콘솔에 세이브 변경 요약과 추천 로그가 출력되고, 코드를 고치면 자동으로 다시 빌드됩니다. Node 20.18 호환을 위해 Vite 6을 사용합니다. Node 20.19 이상이면 Vite 7/8로 올릴 수 있습니다.
 
 ## 테스트
 
